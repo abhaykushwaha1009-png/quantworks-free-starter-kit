@@ -1,0 +1,9 @@
+QuantWorks All-in-One Free Starter Pack (6 Product Samples)
+Generated: 2026-12-13
+================================================================
+7509f429c814fdd4f82e32b687c80df938b3d83cd183e282baa5985f7838b5b0    2552 B  01_TradeCompare_MT5_Outlier_Checklist.zip
+4a604d0a6f5544aadb7517e95ff9eed5c72ec98fa0fd00bdb0bfa517da5d9a74    1568 B  02_EmbedCalculator_Free_Widget.zip
+9578b82a93a67aa29ddd21fc1a93a1bbafc8f79a2df028692de481b22fc2d30c    1518 B  03_LicenseKit_Free_Worker.zip
+84f3a1d68a885ed0f0470c0e3966065383b26e2a9effdc721a125f2a778f2ab3    1384 B  04_NotionTrade_Free_Journal.zip
+db9087eb5cf0b7881e73e84086813db7d4b20ece2863c71b85e84c481bfb038b    2189 B  05_SafeTrader_Free_Risk_Guard.zip
+56026e523f359d28ac611b2887520e7f8820267765ca2b2c939048c796e886f8    1454 B  06_MobileGuard_Free_Alert_Script.zip
