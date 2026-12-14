@@ -31,3 +31,32 @@ Looking for 118 free browser-based calculators and 24 citation-ready formula gui
 ## License
 
 Starter utilities in this repository are MIT-licensed. Production v1.0 ZIP releases include a perpetual Commercial Single-Buyer Source License with offline SHA-256 verification.
+
+<!--QW_GH_DEMOS_S112_START-->
+## Try All 6 Interactive Live Browser Demos (Zero Signup)
+
+Test every QuantWorks kit live in your browser before buying. All 6 full self-hosted source kits ($244 combined value) are available together in the **[QuantWorks All-6 Bundle — $99 One-Time (Save $145)](https://payhip.com/b/VEAhP?utm_source=github&utm_medium=readme&utm_campaign=bundle99)** with zero subscriptions and offline SHA-256 verification.
+
+| Kit | What It Solves | Interactive Demo | Storefront |
+| :--- | :--- | :--- | :--- |
+| **TradeCompare** ($39) | Offline MT5 Backtest Diff & Outlier Audit | [Try Live Browser Demo](https://tradecompare.pages.dev/demo.html) | [Product Specs](https://tradecompare.pages.dev/) |
+| **EmbedCalculator** ($49) | 10 White-Label Vanilla JS Web Calculators | [Try Live Browser Demo](https://embedcalculator.pages.dev/demo.html) | [Product Specs](https://embedcalculator.pages.dev/) |
+| **SafeTrader** ($49) | Demo-Guarded MT5 MCP & Pre-Trade Risk Guard | [Try Live Browser Demo](https://safetrader.pages.dev/demo.html) | [Product Specs](https://safetrader.pages.dev/) |
+| **MobileGuard** ($39) | MT5 Mobile Order Risk Enforcer & Kill-Switch | [Try Live Browser Demo](https://mobileguard.pages.dev/demo.html) | [Product Specs](https://mobileguard.pages.dev/) |
+| **LicenseKit** ($39) | Self-Hosted Cloudflare Worker & Ed25519 Licensing | [Try Live Browser Demo](https://licensekit.pages.dev/demo.html) | [Product Specs](https://licensekit.pages.dev/) |
+| **NotionTrade** ($29) | Lot-Size & Prop-Firm Buffer Notion Embed | [Try Live Browser Demo](https://notiontrade.pages.dev/demo.html) | [Product Specs](https://notiontrade.pages.dev/) |
+
+### Free Verified Starter ZIPs & Hub Tools
+- [`embedcalculator-free-widget-sample.zip`](https://quantworks.pages.dev/samples/embedcalculator-free-widget-sample.zip) (1568 bytes, SHA-256 prefix `4a604d0a6f5544aa`)
+- [`licensekit-free-worker-sample.zip`](https://quantworks.pages.dev/samples/licensekit-free-worker-sample.zip) (1518 bytes, SHA-256 prefix `9578b82a93a67aa2`)
+- [`mobileguard-free-alert-script.zip`](https://quantworks.pages.dev/samples/mobileguard-free-alert-script.zip) (1454 bytes, SHA-256 prefix `56026e523f359d28`)
+- [`notiontrade-free-journal-template.zip`](https://quantworks.pages.dev/samples/notiontrade-free-journal-template.zip) (1384 bytes, SHA-256 prefix `84f3a1d68a885ed0`)
+- [`quantworks-free-starter-pack.zip`](https://quantworks.pages.dev/samples/quantworks-free-starter-pack.zip) (12086 bytes, SHA-256 prefix `d19f63f87a79f37f`)
+- [`safetrader-free-risk-calculator.zip`](https://quantworks.pages.dev/samples/safetrader-free-risk-calculator.zip) (2189 bytes, SHA-256 prefix `db9087eb5cf0b788`)
+
+- **QuantWorks Hub:** https://quantworks.pages.dev/
+- **All-6 vs. $1,992/yr SaaS Comparison:** https://quantworks.pages.dev/compare/
+- **Build vs. Buy ROI Calculator:** https://quantworks.pages.dev/roi/
+- **Offline SHA-256 Release Verifier:** https://quantworks.pages.dev/verify/
+- **LLM / Agent Index:** https://quantworks.pages.dev/llms.txt
+<!--QW_GH_DEMOS_S112_END-->
