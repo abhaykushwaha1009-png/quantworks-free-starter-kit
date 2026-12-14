@@ -5,6 +5,7 @@ Free, offline-first starter utilities and templates from **[QuantWorks](https://
 ## Live Storefront, Calculators & Verification Proof
 
 - **QuantWorks Catalog:** [https://quantworks.pages.dev/](https://quantworks.pages.dev/)
+- **All-6 Kits vs. $1,992/yr SaaS Comparison:** [https://quantworks.pages.dev/compare/](https://quantworks.pages.dev/compare/)
 - **Build vs. Buy ROI Calculator:** [https://quantworks.pages.dev/roi/](https://quantworks.pages.dev/roi/)
 - **Offline SHA-256 Release Verification & License Proof:** [https://quantworks.pages.dev/verify/](https://quantworks.pages.dev/verify/)
 - **Free 6-Kit Starter Pack ZIP:** [https://quantworks.pages.dev/samples/](https://quantworks.pages.dev/samples/)
