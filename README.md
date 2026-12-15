@@ -60,3 +60,17 @@ Test every QuantWorks kit live in your browser before buying. All 6 full self-ho
 - **Offline SHA-256 Release Verifier:** https://quantworks.pages.dev/verify/
 - **LLM / Agent Index:** https://quantworks.pages.dev/llms.txt
 <!--QW_GH_DEMOS_S112_END-->
+
+## QuantWorks v1.2 Live Demo & Storefront Matrix
+
+| Product | One-Time | Storefront | Interactive Demo |
+| :--- | :--- | :--- | :--- |
+| **TradeCompare** | $29 | [Storefront](https://tradecompare.pages.dev/) | [Live Demo](https://tradecompare.pages.dev/demo.html) |
+| **EmbedCalculator** | $49 | [Storefront](https://embedcalculator.pages.dev/) | [Live Demo](https://embedcalculator.pages.dev/demo.html) |
+| **SafeTrader** | $49 | [Storefront](https://safetrader.pages.dev/) | [Live Demo](https://safetrader.pages.dev/demo.html) |
+| **MobileGuard** | $39 | [Storefront](https://mobileguard.pages.dev/) | [Live Demo](https://mobileguard.pages.dev/demo.html) |
+| **LicenseKit** | $39 | [Storefront](https://licensekit.pages.dev/) | [Live Demo](https://licensekit.pages.dev/demo.html) |
+| **NotionTrade** | $29 | [Storefront](https://notiontrade.pages.dev/) | [Live Demo](https://notiontrade.pages.dev/demo.html) |
+
+- **All-6 Commercial Bundle ($99 one-time):** https://payhip.com/b/VEAhP
+- **Offline SHA-256 Checksum Verifier:** https://quantworks.pages.dev/verify/
